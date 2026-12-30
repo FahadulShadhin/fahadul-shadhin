@@ -2,7 +2,7 @@ export const projects = [
   {
     name: "ERD to Prisma",
     github: "https://github.com/FahadulShadhin/erd-to-prisma",
-    live: "https://erd-to-prisma.netlify.app/",
+    live: "https://erd-to-prisma.onrender.com/web/",
     type: "Developer tool",
     description: "A web application for designing entity-relationship diagrams and generating Prisma schema definitions.",
     stack: ["Prisma", "Database design", "TypeScript", "React"],
